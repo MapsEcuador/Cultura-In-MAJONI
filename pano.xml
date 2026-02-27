@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.4" hassounds="0" apprev="20938" start="node1">
+  <panorama id="node1">
+    <input levelbias="0.400" overlap="1" levelingpitch="0" levelingroll="0" leveltilesize="510" height="2976" levelbiashidpi="1.000" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="157.178">
+      <start fov="117.3" pan="-129.16" tilt="-2.59" projection="4"/>
+      <flyin fov="117.3" pan="-129.16" tilt="-2.59" projection="4"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="117.3" scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata title="INGRESO" description="" comment="" tags="MAJONI" longitude="-79.00485770" customnodeid="" nodeid="node1" heading="157.178" source="" author="" info="" copyright="" datetime="" latitude="-2.89671600"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label textalpha="1" background="1" backgroundcolor="0xffffff" borderradius="1" textcolor="0x000000" wordwrap="1" height="20" border="1" enabled="1" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" handcursor="1"/>
+      <hotspot title="AREA 1" description="" id="Point02" pan="148.418" tilt="0" url="{node2}" distance="13.3726" target="78.8/-2.1/100.0" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomoutpause="1" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomin="0" zoomafterinfov="140" blendtime="1" zoomspeed="2" enabled="1" type="crossdissolve" zoomfov="40" softedge="0"/>
+    <autorotate nodefilter="" nodedelay="0.00" returntohorizon="0.000" speed="0.040" delay="0.00" startloaded="0" enabled="1" useanimation="0" horizonfromdefview="0" noderandom="1"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control simulatemass="1" lockedkeyboard="0" invertcontrol="1" lockedkeyboardzoom="0" rubberband="0" lockedmouse="0" invertwheel="0" speedwheel="1" contextfullscreen="1" contextvr="1" sensitivity="8" lockedwheel="0" zoomcentercursor="1" dblclickfullscreen="0" contextprojections="0" hideabout="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelbias="0.400" overlap="1" levelingpitch="0" levelingroll="0" leveltilesize="510" height="2976" levelbiashidpi="1.000" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="95.0665">
+      <start fov="100" pan="-143.27" tilt="-6.39" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata title="AREA 1" description="" comment="" tags="MAJONI" longitude="-79.00483936" customnodeid="" nodeid="node2" heading="95.0665" source="" author="" info="" copyright="" datetime="" latitude="-2.89659714"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label textalpha="1" background="1" backgroundcolor="0xffffff" borderradius="1" textcolor="0x000000" wordwrap="1" height="20" border="1" enabled="1" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" handcursor="1"/>
+      <hotspot title="INGRESO" description="" id="Point01" pan="266.306" tilt="0" url="{node1}" distance="13.3726" target="-30.1/-2.1/117.3" skinid="ht_node"/>
+      <hotspot title="AREA 2" description="" id="Point02" pan="171.48" tilt="15.65" url="{node3}" distance="13.3389" target="-64.7/-9.8/127.0" skinid="ht_node"/>
+      <hotspot title="AREA 3" description="" id="Point03" pan="80.2899" tilt="0" url="{node4}" distance="14.016" target="-96.2/1.7/100.0" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomoutpause="1" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomin="0" zoomafterinfov="140" blendtime="1" zoomspeed="2" enabled="1" type="crossdissolve" zoomfov="40" softedge="0"/>
+    <autorotate nodefilter="" nodedelay="0.00" returntohorizon="0.000" speed="0.040" delay="0.00" startloaded="0" enabled="1" useanimation="0" horizonfromdefview="0" noderandom="1"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control simulatemass="1" lockedkeyboard="0" invertcontrol="1" lockedkeyboardzoom="0" rubberband="0" lockedmouse="0" invertwheel="0" speedwheel="1" contextfullscreen="1" contextvr="1" sensitivity="8" lockedwheel="0" zoomcentercursor="1" dblclickfullscreen="0" contextprojections="0" hideabout="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbias="0.400" overlap="1" levelingpitch="-1.63279" levelingroll="0.59633400000000003" leveltilesize="510" height="2976" levelbiashidpi="1.000" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="170.407">
+      <start fov="125.92" pan="-57.98" tilt="-2.96" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata title="AREA 2" description="" comment="" tags="MAJONI" longitude="-79.00495470" customnodeid="" nodeid="node3" heading="170.407" source="" author="" info="" copyright="" datetime="" latitude="-2.89656366"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label textalpha="1" background="1" backgroundcolor="0xffffff" borderradius="1" textcolor="0x000000" wordwrap="1" height="20" border="1" enabled="1" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" handcursor="1"/>
+      <hotspot title="AREA 1" description="" id="Point01" pan="64.2008" tilt="0" url="{node2}" distance="13.3389" target="$fwd" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomoutpause="1" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomin="0" zoomafterinfov="140" blendtime="1" zoomspeed="2" enabled="1" type="crossdissolve" zoomfov="40" softedge="0"/>
+    <autorotate nodefilter="" nodedelay="0.00" returntohorizon="0.000" speed="0.040" delay="0.00" startloaded="0" enabled="1" useanimation="0" horizonfromdefview="0" noderandom="1"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control simulatemass="1" lockedkeyboard="0" invertcontrol="1" lockedkeyboardzoom="0" rubberband="0" lockedmouse="0" invertwheel="0" speedwheel="1" contextfullscreen="1" contextvr="1" sensitivity="8" lockedwheel="0" zoomcentercursor="1" dblclickfullscreen="0" contextprojections="0" hideabout="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelbias="0.400" overlap="1" levelingpitch="0" levelingroll="0" leveltilesize="510" height="2976" levelbiashidpi="1.000" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="295.429">
+      <start fov="100" pan="36.09" tilt="3.31" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fov="140" scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata title="AREA 3" description="" comment="" tags="MAJONI" longitude="-79.00480717" customnodeid="" nodeid="node4" heading="295.429" source="" author="" info="" copyright="" datetime="" latitude="-2.89647526"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label textalpha="1" background="1" backgroundcolor="0xffffff" borderradius="1" textcolor="0x000000" wordwrap="1" height="20" border="1" enabled="1" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" width="180"/>
+      <polystyle backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" handcursor="1"/>
+      <hotspot title="AREA 1" description="" id="Point01" pan="460.652" tilt="0" url="{node2}" distance="14.016" target="$fwd" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomoutpause="1" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomin="0" zoomafterinfov="140" blendtime="1" zoomspeed="2" enabled="1" type="crossdissolve" zoomfov="40" softedge="0"/>
+    <autorotate nodefilter="" nodedelay="0.00" returntohorizon="0.000" speed="0.040" delay="0.00" startloaded="0" enabled="1" useanimation="0" horizonfromdefview="0" noderandom="1"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control simulatemass="1" lockedkeyboard="0" invertcontrol="1" lockedkeyboardzoom="0" rubberband="0" lockedmouse="0" invertwheel="0" speedwheel="1" contextfullscreen="1" contextvr="1" sensitivity="8" lockedwheel="0" zoomcentercursor="1" dblclickfullscreen="0" contextprojections="0" hideabout="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="MAJONI" description="" comment="" author="" tags="" copyright=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map title="" mapprovider="custom" mapstyle="streets" mapurltemplate="http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" googlecustomstylecode="" id="Map01" index="0" mapmaxzoom="19" type="web"/>
+</tour>
